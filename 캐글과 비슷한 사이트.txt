@@ -1,0 +1,15 @@
+캐글과 비슷한 데이터 사이언스/머신러닝 경진대회 플랫폼이 여러 개 있습니다.
+
+주요 글로벌 플랫폼
+DrivenData ([drivendata.org](https://www.drivendata.org/)): 사회 공헌·사회적 영향력 중심 대회. 건강, 환경, 공공 문제 등을 다룹니다.
+Zindi ([zindi.africa](https://zindi.africa/)): 아프리카 중심 플랫폼. 실제 지역 문제(농업, 의료, 금융 등)를 다루는 대회가 많습니다.
+AIcrowd ([aicrowd.com](https://www.aicrowd.com/)): 연구 지향·강화학습·게임 등 전문 챌린지. 학회와 연계된 대회도 종종 있습니다.
+Tianchi (알리바바 클라우드) ([tianchi.aliyun.com](https://tianchi.aliyun.com/)): 중국 최대 규모 플랫폼. 사용자 수와 대회 수가 매우 많고, 캐글과 유사한 구조입니다. 영어 지원이 제한적인 경우도 있습니다.
+Codabench / CodaLab ([codabench.org](https://www.codabench.org/)): 오픈소스 기반, 재현 가능한 연구/벤치마크 대회에 강점. 학술·연구 커뮤니티에서 많이 쓰입니다.
+Signate ([signate.jp](https://signate.jp/)): 일본판 캐글. 일본 기업·정부 연계 대회가 많습니다.
+Numerai ([numer.ai](https://numer.ai/)): 금융·주식 예측 중심의 지속형 토너먼트. 암호화폐 스테이킹으로 보상을 받는 구조입니다.
+한국 플랫폼
+데이콘 (DACON) ([dacon.io](https://dacon.io/)): 국내에서 가장 활성화된 캐글형 플랫폼입니다. 정기 대회, 해커톤, 코드 공유, 랭킹 시스템 등이 있고, 한국어로 편하게 이용할 수 있습니다. 실무/채용 연계 대회도 자주 열립니다.
+기타
+Analytics Vidhya / DataHack: 인도 중심의 대회·학습 플랫폼.
+ML Contests ([mlcontests.com](https://mlcontests.com/)): 여러 플랫폼의 대회를 한곳에 모아 보여주는 애그리게이터 사이트. 현재 진행 중인 대회를 한눈에 보기 좋습니다.
